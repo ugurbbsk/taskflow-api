@@ -2,8 +2,6 @@
 
 **Proje Adı:** TASKFLOW  API  
 **Test Ortamı:** `http://localhost:3000` (Node.js & Express.js)  
-**Test Aracı:** Postman  
-**Test Tarihi:** 18.11.2026  
 
 ---
 
