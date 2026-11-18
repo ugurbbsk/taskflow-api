@@ -1,0 +1,12 @@
+# Bağımlılıklar
+node_modules/
+
+# Ortam değişkenleri (Gizli değişkenleri git'e ekleme!)
+.env
+
+# Log dosyaları
+logs/*.log
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
